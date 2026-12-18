@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Ganga Valley School</title>
+<meta name="claude:search" content="A scroll-driven film page for Ganga Valley School. Scrolling plays a short animated film from above the clouds down to an empty plot, through construction, to the finished school and its gates. Dark cinematic letterbox with serif captions and a chapter progress bar.">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+  <!-- the film -->
+  <canvas id="film" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="dim" aria-hidden="true"></div>
+  <canvas id="grain" aria-hidden="true"></canvas>
+
+  <!-- letterbox -->
+  <header class="bar bar-top">
+    <div class="mark" aria-hidden="true">Ganga Valley School</div>
+    <div class="count" aria-hidden="true"><span id="count-now">1</span><i></i><span id="count-all">4</span></div>
+  </header>
+
+  <!-- chapter caption, changes with the film -->
+  <p class="caption" id="caption" aria-live="polite"></p>
+
+  <!-- bottom band: progress line with chapter stops (click to jump) -->
+  <nav class="bar bar-bottom" aria-label="Chapters">
+    <div class="rail" id="rail">
+      <div class="rail-line"><b id="rail-fill"></b></div>
+      <ol class="stops" id="stops"></ol>
+    </div>
+    <div class="hint" aria-hidden="true">Scroll <i></i></div>
+  </nav>
+
+  <!-- the end -->
+  <div class="credit">
+    <span class="credit-label">Concept By</span>
+    <span class="credit-name">Aditya Swarup</span>
+  </div>
+  <section class="title-wrap" aria-label="Ganga Valley School">
+    <h1 class="title" id="title">Ganga Valley School</h1>
+    <div class="rule" aria-hidden="true"></div>
+  </section>
+
+  <!-- loader -->
+  <div class="loader" id="loader">
+    <div class="loader-name">Ganga Valley School</div>
+    <div class="loader-line"><b id="loader-bar"></b></div>
+    <div class="loader-pct"><span id="loader-pct">0</span></div>
+  </div>
+
+  <!-- this tall block is what you scroll through -->
+  <div id="track"></div>
+
+  <noscript><p class="nojs">Please allow JavaScript to see this page.</p></noscript>
+
+  <script src="frames/frames.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
